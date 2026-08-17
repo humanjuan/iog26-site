@@ -89,9 +89,6 @@ export default defineConfig({
                         if (id.includes('react/') || id.includes('react-dom/') || id.includes('react-router')) {
                             return 'react-vendor';
                         }
-                        if (id.includes('gsap') || id.includes('motion')) {
-                            return 'animation-vendor';
-                        }
                     }
                 },
                 // JS de entrada (main) -> dist/js/

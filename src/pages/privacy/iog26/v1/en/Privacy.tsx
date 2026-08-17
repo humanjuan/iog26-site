@@ -1,4 +1,3 @@
-import {motion} from 'motion/react';
 import iOG26 from '/logo.webp';
 import tape from '@/assets/img/tape1.png';
 import { useEffect } from 'react';
@@ -21,15 +20,15 @@ const Privacy = () => {
         setOgType('article');
         setOgImage(DEFAULT_OG_IMAGE);
         setHreflangs({
-            en: `${BASE_URL}/privacy/iog26/en/v1`,
-            es: `${BASE_URL}/privacy/iog26/es/v1`,
-            it: `${BASE_URL}/privacy/iog26/it/v1`,
-            'x-default': `${BASE_URL}/privacy/iog26/en/v1`,
+            'x-default': `${BASE_URL}/privacy/iog26`,
+            en: `${BASE_URL}/privacy/iog26`,
+            es: `${BASE_URL}/privacy/iog26`,
+            it: `${BASE_URL}/privacy/iog26`,
         });
         injectJSONLD('ld-privacy', {
             '@context': 'https://schema.org',
             '@type': 'Article',
-            headline: 'Privacy Policy – iOG26 Call Filter',
+            headline: title,
             inLanguage: 'en',
             dateModified: new Date().toISOString(),
             mainEntityOfPage: url,
@@ -40,14 +39,14 @@ const Privacy = () => {
 
     return (
         <div className="min-h-screen flex flex-col bg-(--color-background) text-(--color-text)">
-            <div className="bg-noise"></div>
+            <div className="bg-noise fixed pointer-events-none select-none z-20" aria-hidden="true"></div>
             <main className="relative min-h-screen">
                 <div className="relative z-10  max-w-5xl mx-auto px-6 py-16 text-(--color-text)">
 
                     <div className="flex justify-center items-center max-w-5xl mb-15">
                         <div className="relative group">
                             <a href="https://iog26.humanjuan.com" target="_blank" rel="noopener noreferrer" aria-label="Open iOG26">
-                                <motion.div
+                                <div
                                     className="relative mb-0 w-[200px] h-[200px] rounded-lg -rotate-2 origin-top shadow-[6px_12px_16px_rgba(0,0,0,0.25),-3px_-2px_4px_rgba(0,0,0,0.05)]"
                                 >
                                     <img
@@ -59,7 +58,7 @@ const Privacy = () => {
                                         loading="lazy"
                                         decoding="async"
                                     />
-                                </motion.div>
+                                </div>
                             </a>
                             <img
                                 src={tape}

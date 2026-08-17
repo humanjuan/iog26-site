@@ -1,4 +1,3 @@
-import {motion} from "motion/react";
 import {BuyMeACoffee, Github, GooglePlay} from "../components/Icons.tsx";
 import {useI18n} from "../context/I18nContext.tsx";
 import { EXTERNAL_LINKS } from "@/constants/links";
@@ -29,59 +28,45 @@ const HomeSection = () => {
     return (
         <section
             className="home min-h-[100svh] flex items-center justify-center bg-(--color-background) text-(--color-accent-3)">
-            <motion.div
-                className="relative z-10 flex items-center justify-center flex-col min-h-[100svh] w-full p-6 overflow-hidden"
-                initial={{opacity: 0, y: 50}}
-                animate={{opacity: 1, y: 0}}
-                transition={{duration: 0.8, ease: "easeOut"}}
+            <div
+                className="relative z-10 flex items-center justify-center flex-col min-h-[100svh] w-full p-6 overflow-hidden animate-fade-in"
             >
-                <motion.img
+                <img
                     src="/logo.webp"
                     alt="iOG26 logo"
-                    className="md:w-[350px] sm:w-[50px] w-[250px] object-contain select-none"
-                    initial={{opacity: 0, scale: 0.8, y: 20}}
-                    animate={{opacity: 1, scale: 1, y: 0}}
-                    transition={{duration: 1.2, ease: "easeOut"}}
+                    width={354}
+                    height={354}
+                    loading="eager"
+                    decoding="async"
+                    className="md:w-[350px] sm:w-[50px] w-[250px] aspect-square object-contain select-none animate-scale-in"
                 />
 
                 {/* === Título principal === */}
-                <motion.h1
+                <h1
                     className="relative text-5xl md:text-8xl font-norse select-none mt-8 text-transparent bg-clip-text
-                    bg-gradient-to-b from-(--color-accent) via-(--color-accent-2) to-(--color-accent-3) drop-shadow-[0_2px_12px_var(--color-shadow)]"
-                    initial={{ opacity: 0, scale: 0.8, y: 40 }}
-                    animate={{ opacity: 1, scale: 1, y: 0 }}
-                    transition={{ delay: 1.2, duration: 0.8, ease: "easeOut" }}
+                    bg-gradient-to-b from-(--color-accent) via-(--color-accent-2) to-(--color-accent-3) drop-shadow-[0_2px_12px_var(--color-shadow)] animate-slide-up"
                 >
                     {t('home.title')}
-                </motion.h1>
+                </h1>
 
                 {/* === Subtítulo / Eslogan === */}
-                <motion.p
-                    className="mt-4 text-lg md:text-2xl text-(--color-text-secondary) font-light tracking-wide italic select-none max-w-xl"
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 2.1, duration: 0.8, ease: "easeOut" }}
+                <p
+                    className="mt-4 text-lg md:text-2xl text-(--color-text-secondary) font-light tracking-wide italic select-none max-w-xl animate-fade-in"
                 >
                     {t('home.tagline.part1')}{" "}
                     <span className="text-(--color-accent-2) font-medium not-italic">
                         {t('home.tagline.part2')}
                     </span>
-                </motion.p>
+                </p>
 
                 {/* === Línea decorativa === */}
-                <motion.div
-                    className="mt-8 w-24 h-[2px] bg-gradient-to-r from-(--color-accent) via-(--color-accent-2) to-(--color-accent-3) rounded-full opacity-90"
-                    initial={{ scaleX: 0 }}
-                    animate={{ scaleX: 1 }}
-                    transition={{ delay: 2.6, duration: 0.6, ease: "easeOut" }}
+                <div
+                    className="mt-8 w-24 h-[2px] bg-gradient-to-r from-(--color-accent) via-(--color-accent-2) to-(--color-accent-3) rounded-full opacity-90 animate-fade-in"
                 />
 
                 {/* === Íconos decorativos === */}
-                <motion.div
-                    className="flex justify-center gap-10 mt-10 text-(--color-accent-2)"
-                    initial={{ opacity: 0, scale: 0.8 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ delay: 3.0, duration: 0.8, ease: 'easeOut' }}
+                <div
+                    className="flex justify-center gap-10 mt-10 text-(--color-accent-2) animate-scale-in"
                 >
                     <a
                         href={EXTERNAL_LINKS.googlePlay}
@@ -113,8 +98,8 @@ const HomeSection = () => {
                     >
                         <BuyMeACoffee size={40} color="#fafbfc" className="drop-shadow-[0_0_10px_var(--color-shadow)] hover:scale-110 transition-transform duration-300" />
                     </a>
-                </motion.div>
-            </motion.div>
+                </div>
+            </div>
         </section>
     );
 };
