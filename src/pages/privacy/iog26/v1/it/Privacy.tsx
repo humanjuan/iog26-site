@@ -46,23 +46,26 @@ const Privacy = () => {
                         <div className="relative group">
                             <a href="https://iog26.humanjuan.com" target="_blank" rel="noopener noreferrer" aria-label="Apri iOG26">
                                 <motion.div
-                                    className="relative mb-0 w-[200px] h-[200px] rounded-lg -rotate-2"
-                                    style={{
-                                        transformOrigin: 'top center',
-                                        boxShadow: '6px 12px 16px rgba(0,0,0,0.25), -3px -2px 4px rgba(0,0,0,0.05)',
-                                    }}
+                                    className="relative mb-0 w-[200px] h-[200px] rounded-lg -rotate-2 origin-top shadow-[6px_12px_16px_rgba(0,0,0,0.25),-3px_-2px_4px_rgba(0,0,0,0.05)]"
                                 >
                                     <img
                                         src={iOG26}
                                         alt="iOG26 Call Filter"
+                                        width={500}
+                                        height={500}
                                         className="w-full h-full object-cover rounded-lg transition-opacity duration-300 bg-(--color-text)"
                                         loading="lazy"
+                                        decoding="async"
                                     />
                                 </motion.div>
                             </a>
                             <img
                                 src={tape}
                                 alt="Tape"
+                                width={588}
+                                height={212}
+                                loading="lazy"
+                                decoding="async"
                                 className="absolute top-[-15px] left-1/2 -translate-x-1/2 w-[80px] z-10 pointer-events-none -rotate-10"
                             />
                         </div>

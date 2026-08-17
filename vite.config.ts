@@ -84,6 +84,16 @@ export default defineConfig({
         assetsInlineLimit: 4096,
         rollupOptions: {
             output: {
+                manualChunks(id) {
+                    if (id.includes('node_modules')) {
+                        if (id.includes('react/') || id.includes('react-dom/') || id.includes('react-router')) {
+                            return 'react-vendor';
+                        }
+                        if (id.includes('gsap') || id.includes('motion')) {
+                            return 'animation-vendor';
+                        }
+                    }
+                },
                 // JS de entrada (main) -> dist/js/
                 entryFileNames: 'js/[name]-[hash].js',
                 // JS chunks (code-splitting) -> dist/js/

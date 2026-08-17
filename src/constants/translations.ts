@@ -31,7 +31,11 @@ export const translations: Translations = {
         'home.tagline.part2': 'Answer what matters',
 
         'section1.title': 'Block unwanted calls',
-        'section1.p1': 'iOG26 scans every incoming number and compares it with your <strong class="text-(--color-accent)">local</strong> and <strong class="text-(--color-accent)">private</strong> database, automatically identifying the numbers you’ve marked as annoying. You’ll only receive the calls that truly matter.',
+        'section1.p1_1': 'iOG26 scans every incoming number and compares it with your ',
+        'section1.p1_local': 'local',
+        'section1.p1_2': ' and ',
+        'section1.p1_private': 'private',
+        'section1.p1_3': ' database, automatically identifying the numbers you’ve marked as annoying. You’ll only receive the calls that truly matter.',
         'section1.p2': 'Peace begins when your phone knows how to say no.',
 
         'section2.title': 'Prefix blocking',
@@ -57,7 +61,11 @@ export const translations: Translations = {
         'home.tagline.part2': 'Responde lo importante',
 
         'section1.title': 'Bloquea llamadas no deseadas',
-        'section1.p1': 'iOG26 analiza cada número entrante y lo contrasta con su base de datos <strong class="text-(--color-accent)">local</strong> y <strong class="text-(--color-accent)">privada</strong>, identificando automáticamente los números que tú definiste como molestos. Tú solo recibirás las llamadas que realmente importan.',
+        'section1.p1_1': 'iOG26 analiza cada número entrante y lo contrasta con su base de datos ',
+        'section1.p1_local': 'local',
+        'section1.p1_2': ' y ',
+        'section1.p1_private': 'privada',
+        'section1.p1_3': ', identificando automáticamente los números que tú definiste como molestos. Tú solo recibirás las llamadas que realmente importan.',
         'section1.p2': 'La tranquilidad empieza cuando tu teléfono sabe decir no.',
 
         'section2.title': 'Bloqueo por prefijo',
@@ -83,7 +91,11 @@ export const translations: Translations = {
         'home.tagline.part2': 'Rispondi solo a ciò che conta',
 
         'section1.title': 'Blocca le chiamate indesiderate',
-        'section1.p1': 'iOG26 analizza ogni numero in arrivo e lo confronta con il tuo database <strong class="text-(--color-accent)">locale</strong> e <strong class="text-(--color-accent)">privato</strong>, identificando automaticamente i numeri che hai segnalato come fastidiosi. Riceverai solo le chiamate che contano davvero.',
+        'section1.p1_1': 'iOG26 analizza ogni numero in arrivo e lo confronta con il tuo database ',
+        'section1.p1_local': 'locale',
+        'section1.p1_2': ' e ',
+        'section1.p1_private': 'privato',
+        'section1.p1_3': ', identificando automaticamente i numeri che hai segnalato come fastidiosi. Riceverai solo le chiamate che contano davvero.',
         'section1.p2': 'La tranquillità inizia quando il tuo telefono sa dire di no.',
 
         'section2.title': 'Blocco per prefisso',

@@ -554,19 +554,11 @@ const Landing = ({includeLayout = false}) => {
 
                     {/* Teléfono persistente */}
                     <div
-                        className="fixed left-1/2 -translate-x-1/2 top-5 md:top-1/2 md:-translate-y-1/2 z-30 pointer-events-none"
-                        style={{
-                            perspective: "3000px",
-                            transformStyle: "preserve-3d",
-                        }}
+                        className="fixed left-1/2 -translate-x-1/2 top-5 md:top-1/2 md:-translate-y-1/2 z-30 pointer-events-none [perspective:3000px] [transform-style:preserve-3d]"
                     >
                         <div
                             ref={phoneRef}
-                            className="w-[210px] sm:w-[240px] md:w-[260px] rounded-[2rem]"
-                            style={{
-                                transformStyle: "preserve-3d",
-                                transformOrigin: "center center",
-                            }}
+                            className="w-[210px] sm:w-[240px] md:w-[260px] rounded-[2rem] [transform-style:preserve-3d] origin-center"
                         >
                             <PhoneMockup/>
                         </div>

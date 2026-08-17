@@ -1,0 +1,4 @@
+Contact: mailto:juan.alejandro@humanjuan.com
+Expires: 2027-12-31T23:59:59.000Z
+Canonical: https://iog26.humanjuan.com/.well-known/security.txt
+Preferred-Languages: en, es, it

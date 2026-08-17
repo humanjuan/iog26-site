@@ -1,0 +1,21 @@
+# iOG26
+
+> Privacy-first Android call filter that blocks unwanted calls (spam, anonymous, unknown, custom numbers/prefixes) automatically.
+
+## Site
+
+- [iOG26](https://iog26.humanjuan.com/): Official iOG26 Call Filter application website and documentation.
+
+## Legal & Privacy
+
+- [Privacy Policy (English)](https://iog26.humanjuan.com/privacy/iog26/en/v1): Privacy terms and on-device data handling policies in English.
+- [Privacy Policy (Spanish)](https://iog26.humanjuan.com/privacy/iog26/es/v1): Privacy terms in Spanish.
+- [Privacy Policy (Italian)](https://iog26.humanjuan.com/privacy/iog26/it/v1): Privacy terms in Italian.
+
+## Documentation & Machine Discovery
+
+- [Sitemap](https://iog26.humanjuan.com/sitemap.xml): XML sitemap listing canonical routes.
+- [Robots Policy](https://iog26.humanjuan.com/robots.txt): Machine-readable web crawling and AI agent policy.
+- [AI Policy](https://iog26.humanjuan.com/ai.txt): Emerging machine-readable policy for AI crawlers.
+- [Human Credits](https://iog26.humanjuan.com/humans.txt): Author, developer, and tech stack information.
+- [Security Contact](https://iog26.humanjuan.com/.well-known/security.txt): Security disclosures and vulnerability reporting channel.

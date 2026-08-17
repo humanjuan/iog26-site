@@ -18,47 +18,62 @@ const PhoneMockup = () => {
     return (
         <div className="phone3d relative w-full aspect-[9/19.5] rounded-4xl md:-mt-26">
 
-            <div className="absolute inset-0 bg-[#0d0d0d] rounded-4xl shadow-xl backface-hidden"
-                 style={{ transform: "translateZ(4px)" }}>
+            <div className="absolute inset-0 bg-[#0d0d0d] rounded-4xl shadow-xl backface-hidden [transform:translateZ(4px)]">
 
-                {/* Sección 1: Bloqueo por número */}
+                {/* Sección 1: Bloqueo por número (LCP) */}
                 <img
                     src={lang === 'en' ? enImageBlock : lang == 'es' ? esImageBlock : itImageBlock}
                     alt="Pantalla de bloqueo por número"
-                    className="phone-screen absolute inset-0 w-full h-full object-cover rounded-4xl p-1"
-                    style={{ opacity: 1 }}
+                    width={896}
+                    height={2000}
+                    loading="eager"
+                    fetchPriority="high"
+                    decoding="async"
+                    className="phone-screen absolute inset-0 w-full h-full object-cover rounded-4xl p-1 opacity-100"
                 />
 
                 {/* Sección 2: Bloqueo por prefijo */}
                 <img
                     src={lang === 'en' ? enImagePrefix : lang == 'es' ? esImagePrefix : itImagePrefix}
                     alt="Pantalla de bloqueo por prefijo"
-                    className="phone-screen absolute inset-0 w-full h-full object-cover rounded-4xl p-1"
-                    style={{ opacity: 0 }}
+                    width={896}
+                    height={2000}
+                    loading="lazy"
+                    decoding="async"
+                    className="phone-screen absolute inset-0 w-full h-full object-cover rounded-4xl p-1 opacity-0"
                 />
 
                 {/* Sección 3: Estadísticas */}
                 <img
                     src={lang === 'en' ? enImageStats : lang == 'es' ? esImageStats : itImageStats}
                     alt="Pantalla de estadísticas"
-                    className="phone-screen absolute inset-0 w-full h-full object-cover rounded-4xl p-1"
-                    style={{ opacity: 0 }}
+                    width={896}
+                    height={2000}
+                    loading="lazy"
+                    decoding="async"
+                    className="phone-screen absolute inset-0 w-full h-full object-cover rounded-4xl p-1 opacity-0"
                 />
 
                 {/* Sección 4: Configuración */}
                 <img
                     src={lang === 'en' ? enImageSetting : lang == 'es' ? esImageSetting : itImageSetting}
                     alt="Pantalla de ajustes"
-                    className="phone-screen absolute inset-0 w-full h-full object-cover rounded-4xl p-1"
-                    style={{ opacity: 0 }}
+                    width={896}
+                    height={2000}
+                    loading="lazy"
+                    decoding="async"
+                    className="phone-screen absolute inset-0 w-full h-full object-cover rounded-4xl p-1 opacity-0"
                 />
 
                 {/* Sección 5: Install */}
                 <img
                     src={logo}
-                    alt="Pantalla de ajustes"
-                    className="phone-screen absolute inset-0 w-full h-auto object-center mt-26  p-1"
-                    style={{ opacity: 0 }}
+                    alt="Logo iOG26"
+                    width={500}
+                    height={500}
+                    loading="lazy"
+                    decoding="async"
+                    className="phone-screen absolute inset-0 w-full h-auto object-center mt-26 p-1 opacity-0"
                 />
             </div>
         </div>

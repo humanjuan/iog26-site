@@ -11,7 +11,13 @@ const SectionBlockCalls = () => {
                         <h2 className="text-4xl md:text-6xl font-norse mb-4 text-center md:text-left">
                             {t('section1.title')}
                         </h2>
-                        <p className="md:text-lg leading-relaxed text-center md:text-left" dangerouslySetInnerHTML={{ __html: t('section1.p1') }} />
+                        <p className="md:text-lg leading-relaxed text-center md:text-left">
+                            {t('section1.p1_1')}
+                            <strong className="text-(--color-accent)">{t('section1.p1_local')}</strong>
+                            {t('section1.p1_2')}
+                            <strong className="text-(--color-accent)">{t('section1.p1_private')}</strong>
+                            {t('section1.p1_3')}
+                        </p>
                         <p className="md:text-xl leading-relaxed text-center md:text-left mt-5">
                             {t('section1.p2')}
                         </p>

@@ -7,19 +7,38 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Local environment
+.env
+.env.*
+!.env.example
 *.local
 
-# Editor directories and files
+# OS / Editor noise
 .vscode/*
 !.vscode/extensions.json
-.idea
+.idea/
 .DS_Store
 *.suo
 *.ntvs*
 *.njsproj
-*.sln
 *.sw?
-/index.html
+
+# Temporary files
+.tmp/
+tmp/
+.cache/
+
+# HumanJuan local quality tooling
+.agents/
+audit-core/
+artifacts/
+skills-manifest.json
+GEMINI.md
+scripts/humanjuan-*.mjs

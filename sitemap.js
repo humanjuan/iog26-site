@@ -107,8 +107,9 @@ const aiTxtContent = `# ai.txt – machine-readable policy for AI crawlers\n` +
 `User-agent: PerplexityBot\n` +
 `Allow: /\n` +
 `\n` +
-`User-agent: Applebot-Extended\n` +
-`Allow: /\n`;
+`User-agent: Applebot-Extended
+Allow: /
+`;
 
 const outDir = path.join(__dirname, 'dist');
 if (!fs.existsSync(outDir)) {
